@@ -10,7 +10,7 @@ A clean, lightweight macOS calculator built with native WebKit and AppleScriptOb
 ## Installation
 1. Download `QuickCalc.dmg` from the Releases page.
 2. Open `QuickCalc.dmg` and drag **QuickCalc** into **Applications**.
-3. Because the app is not notarized with an Apple Developer ID, run `xattr -cr /Applications/QuickCalc.app` once in Terminal before opening.
+3. On first launch, if macOS blocks the unsigned app, open **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ## Build from Source
 Run `./build.sh` in Terminal.
